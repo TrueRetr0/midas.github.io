@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Troll Tower Ultimate - Midas</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/manage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="manage-page">
+    <!-- Sidebar -->
+    <aside class="manage-sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">
+                <img src="assets/0 - midasLogo.png" alt="Midas" class="logo-icon-small">
+                <span>Midas</span>
+            </div>
+            <button class="sidebar-toggle" id="sidebarToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div class="sidebar-nav">
+            <div class="nav-section">
+                <div class="nav-item active">
+                    <i class="fas fa-chart-pie"></i>
+                    <span>Overview</span>
+                </div>
+            </div>
+
+            <div class="nav-divider"></div>
+
+            <div class="nav-section">
+                <div class="nav-label">GAME TOOLS</div>
+                <div class="nav-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Events</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-code"></i>
+                    <span>Functions</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-server"></i>
+                    <span>Servers</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>Players</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Logs</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Moderation</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Analytics</span>
+                </div>
+            </div>
+
+            <div class="nav-divider"></div>
+
+            <div class="nav-section">
+                <div class="nav-label">MANAGEMENT</div>
+                <div class="nav-item">
+                    <i class="fas fa-user-shield"></i>
+                    <span>Admins</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-users-cog"></i>
+                    <span>Roles</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fab fa-discord"></i>
+                    <span>Discord</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-code-branch"></i>
+                    <span>Development</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-history"></i>
+                    <span>Audit Log</span>
+                </div>
+            </div>
+
+            <div class="nav-divider"></div>
+
+            <div class="nav-section">
+                <div class="nav-label">LINKS</div>
+                <div class="nav-item">
+                    <i class="fas fa-book"></i>
+                    <span>Docs</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fab fa-discord"></i>
+                    <span>Discord Server</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-file-contract"></i>
+                    <span>Terms of Service</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-user-lock"></i>
+                    <span>Privacy Policy</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar-footer">
+            <button class="logout-btn" id="logoutBtn">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Logout</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="manage-main">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="top-bar-left">
+                <a href="dashboard.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i>
+                    Servers
+                </a>
+                <div class="game-selector">
+                    <button class="game-selector-btn">
+                        <span class="game-name">Troll Tower Ultimate</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="top-bar-right">
+                <div class="admin-badge">
+                    ADMINISTRATOR
+                </div>
+                <div class="user-profile">
+                    <div class="user-avatar-small">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <span class="username">Midas</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <button class="notification-btn">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Server Header -->
+        <div class="server-header">
+            <div class="server-info">
+                <h1>Server Details</h1>
+                <div class="server-badges">
+                    <span class="badge badge-public">
+                        <i class="fas fa-globe"></i>
+                        Public
+                    </span>
+                    <span class="badge badge-running">
+                        <i class="fas fa-play"></i>
+                        Running
+                    </span>
+                </div>
+                <div class="server-id">d8f20293-e9ed-4d50-978d-893877d8f81f</div>
+            </div>
+            <div class="server-actions">
+                <button class="action-btn success">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Join Server
+                </button>
+                <button class="action-btn danger">
+                    <i class="fas fa-power-off"></i>
+                    Shutdown
+                </button>
+                <button class="action-btn primary">
+                    <i class="fas fa-bolt"></i>
+                    Invoke Event
+                </button>
+            </div>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+            <div class="stat-box">
+                <div class="stat-header">
+                    <span>Players</span>
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="stat-content">
+                    <div class="stat-chart">
+                        <svg viewBox="0 0 100 40" class="mini-chart">
+                            <polyline points="0,35 10,30 20,25 30,28 40,20 50,18 60,22 70,15 80,12 90,10 100,8"
+                                fill="none" stroke="rgba(212, 175, 55, 0.5)" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="stat-value">6</div>
+                </div>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-header">
+                    <span>Logs</span>
+                    <i class="fas fa-file-alt"></i>
+                </div>
+                <div class="stat-content">
+                    <div class="stat-chart">
+                        <svg viewBox="0 0 100 40" class="mini-chart">
+                            <polyline points="0,30 10,28 20,32 30,25 40,27 50,23 60,20 70,25 80,18 90,22 100,15"
+                                fill="none" stroke="rgba(212, 175, 55, 0.5)" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="stat-value">294</div>
+                </div>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-header">
+                    <span>Health</span>
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <div class="stat-content">
+                    <div class="stat-value health">healthy</div>
+                </div>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-header">
+                    <span>Memory Usage</span>
+                    <i class="fas fa-memory"></i>
+                </div>
+                <div class="stat-content">
+                    <div class="stat-value">6%</div>
+                </div>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-header">
+                    <span>Server FPS</span>
+                    <i class="fas fa-tachometer-alt"></i>
+                </div>
+                <div class="stat-content">
+                    <div class="stat-value">60</div>
+                </div>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-header">
+                    <span>Data Receive</span>
+                    <i class="fas fa-download"></i>
+                </div>
+                <div class="stat-content">
+                    <div class="stat-value">5 KB/s</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Server Controls -->
+        <div class="controls-section">
+            <h2>SERVER CONTROLS</h2>
+            <div class="controls-grid">
+                <!-- Server Chat -->
+                <div class="control-panel chat-panel">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i class="fas fa-comments"></i>
+                            Server Chat
+                            <span class="live-badge">
+                                <span class="live-dot"></span>
+                                LIVE
+                            </span>
+                        </div>
+                    </div>
+                    <div class="chat-messages">
+                        <div class="chat-message">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Crect fill='%23D4AF37' width='32' height='32'/%3E%3C/svg%3E" class="chat-avatar">
+                            <div class="chat-content">
+                                <div class="chat-header">
+                                    <span class="chat-username">lachiqui1918</span>
+                                    <span class="chat-time">11 minutes ago (7/29/2025, 11:39 AM)</span>
+                                </div>
+                                <div class="chat-text">
+                                    <span class="emoji">😊😁</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" placeholder="Message...">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+
+                <!-- Sessions -->
+                <div class="control-panel sessions-panel">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i class="fas fa-circle"></i>
+                            Sessions
+                            <span class="live-badge">
+                                <span class="live-dot"></span>
+                                LIVE
+                            </span>
+                        </div>
+                    </div>
+                    <div class="sessions-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>STATUS</th>
+                                    <th>PLAYER</th>
+                                    <th>JOINED</th>
+                                    <th>LEFT</th>
+                                    <th>PLAYTIME</th>
+                                    <th>ROBUX SPENT</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span class="status-dot online"></span></td>
+                                    <td class="player-cell">
+                                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Crect fill='%23D4AF37' width='24' height='24'/%3E%3C/svg%3E" class="player-avatar">
+                                        derekVeizaga123
+                                    </td>
+                                    <td>just now</td>
+                                    <td>—</td>
+                                    <td>30s</td>
+                                    <td>0</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="status-dot online"></span></td>
+                                    <td class="player-cell">
+                                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Crect fill='%23D4AF37' width='24' height='24'/%3E%3C/svg%3E" class="player-avatar">
+                                        fernandinha260181
+                                    </td>
+                                    <td>just now</td>
+                                    <td>—</td>
+                                    <td>57s</td>
+                                    <td>0</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="status-dot online"></span></td>
+                                    <td class="player-cell">
+                                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Crect fill='%23D4AF37' width='24' height='24'/%3E%3C/svg%3E" class="player-avatar">
+                                        cristal244652
+                                    </td>
+                                    <td>1 minute ago</td>
+                                    <td>—</td>
+                                    <td>1m 14s</td>
+                                    <td>0</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="status-dot offline"></span></td>
+                                    <td class="player-cell">
+                                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Crect fill='%236B7280' width='24' height='24'/%3E%3C/svg%3E" class="player-avatar">
+                                        pinky79129
+                                    </td>
+                                    <td>1 minute ago</td>
+                                    <td>1 minute ago</td>
+                                    <td>22s</td>
+                                    <td>0</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Panels -->
+            <div class="controls-grid-bottom">
+                <!-- Remote Code Execution -->
+                <div class="control-panel code-panel">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i class="fas fa-terminal"></i>
+                            Remote Code Execution
+                        </div>
+                        <button class="upload-btn">
+                            <i class="fas fa-upload"></i>
+                            Upload File
+                        </button>
+                    </div>
+                    <div class="code-editor">
+                        <div class="code-tabs">
+                            <div class="code-tab active">
+                                untitled1.lua
+                                <i class="fas fa-times"></i>
+                            </div>
+                        </div>
+                        <div class="code-content">
+                            <div class="code-line"><span class="line-number">1</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logs -->
+                <div class="control-panel logs-panel">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i class="fas fa-list"></i>
+                            Logs
+                            <span class="live-badge">
+                                <span class="live-dot"></span>
+                                LIVE
+                            </span>
+                        </div>
+                        <div class="logs-controls">
+                            <button class="log-tab active">All</button>
+                            <button class="log-tab">Output</button>
+                            <button class="show-fulltime">
+                                <i class="fas fa-clock"></i>
+                                Show full time
+                            </button>
+                        </div>
+                    </div>
+                    <div class="logs-content">
+                        <div class="log-info">
+                            These logs expire in 29 days.
+                        </div>
+                        <div class="log-entries">
+                            <div class="log-entry">
+                                <span class="log-time">4 minutes ago</span>
+                                <span class="log-text error">pr1m1p1z474 left the server</span>
+                            </div>
+                            <div class="log-entry">
+                                <span class="log-time">6 minutes ago</span>
+                                <span class="log-text success">pinky79129 joined the server</span>
+                            </div>
+                            <div class="log-entry">
+                                <span class="log-time">10 minutes ago</span>
+                                <span class="log-text">30 Already done our beloved YEYYEYEYEYEYED to user6rTpDzrFzDdE4</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/manage.js"></script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Midas</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="dashboard-page">
+    <!-- Top Navigation -->
+    <nav class="dashboard-nav">
+        <div class="nav-left">
+            <div class="nav-logo">
+                <img src="assets/0 - midasLogo.png" alt="Midas Logo" class="logo-icon">
+                <img src="assets/Midas.png" alt="Midas" class="logo-text">
+            </div>
+        </div>
+        <div class="nav-center">
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search your games..." id="searchGames">
+            </div>
+        </div>
+        <div class="nav-right">
+            <button class="nav-icon-btn" title="Notifications">
+                <i class="fas fa-bell"></i>
+                <span class="notification-badge">3</span>
+            </button>
+            <div class="user-menu">
+                <button class="user-btn" id="userMenuBtn">
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <span class="user-name">Midas</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="user-dropdown" id="userDropdown">
+                    <a href="#"><i class="fas fa-user-circle"></i> Profile</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-question-circle"></i> Help</a>
+                    <div class="dropdown-divider"></div>
+                    <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+        <!-- Sidebar -->
+        <aside class="dashboard-sidebar">
+            <div class="sidebar-section">
+                <div class="sidebar-item active">
+                    <i class="fas fa-gamepad"></i>
+                    <span>My Games</span>
+                </div>
+                <div class="sidebar-item">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Analytics</span>
+                </div>
+                <div class="sidebar-item">
+                    <i class="fas fa-bell"></i>
+                    <span>Notifications</span>
+                    <span class="sidebar-badge">3</span>
+                </div>
+                <div class="sidebar-item">
+                    <i class="fas fa-folder"></i>
+                    <span>Collections</span>
+                </div>
+            </div>
+            <div class="sidebar-divider"></div>
+            <div class="sidebar-section">
+                <div class="sidebar-label">QUICK ACTIONS</div>
+                <div class="sidebar-item">
+                    <i class="fas fa-plus"></i>
+                    <span>Add New Game</span>
+                </div>
+                <div class="sidebar-item">
+                    <i class="fas fa-download"></i>
+                    <span>Import Data</span>
+                </div>
+                <div class="sidebar-item">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Content Area -->
+        <div class="dashboard-content">
+            <!-- Header -->
+            <div class="content-header">
+                <div>
+                    <h1>My Games</h1>
+                    <p>Select a game to manage and monitor</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-secondary">
+                        <i class="fas fa-filter"></i>
+                        Filter
+                    </button>
+                    <button class="btn-primary">
+                        <i class="fas fa-plus"></i>
+                        Add Game
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stats Overview -->
+            <div class="stats-overview">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">12</span>
+                        <span class="stat-label">Total Games</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">5,432</span>
+                        <span class="stat-label">Active Players</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">24</span>
+                        <span class="stat-label">Running Servers</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">3</span>
+                        <span class="stat-label">Alerts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="filter-tabs">
+                <button class="tab-btn active">All Games</button>
+                <button class="tab-btn">Active</button>
+                <button class="tab-btn">Development</button>
+                <button class="tab-btn">Archived</button>
+            </div>
+
+            <!-- Games List -->
+            <div class="games-list">
+                <!-- Game Item 1 -->
+                <div class="game-item">
+                    <div class="game-thumbnail">
+                        <div class="game-placeholder">
+                            <i class="fas fa-tower-broadcast"></i>
+                        </div>
+                        <div class="game-status online">
+                            <span></span>
+                            Online
+                        </div>
+                    </div>
+                    <div class="game-details">
+                        <h3>Troll Tower Ultimate</h3>
+                        <p class="game-description">Strategic tower defense game with multiplayer support</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-users"></i> 1,234 players</span>
+                            <span><i class="fas fa-server"></i> 6 servers</span>
+                            <span><i class="fas fa-clock"></i> Updated 2h ago</span>
+                        </div>
+                    </div>
+                    <div class="game-stats">
+                        <div class="stat-mini">
+                            <span class="stat-mini-value">98%</span>
+                            <span class="stat-mini-label">Uptime</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-mini-value">4.8</span>
+                            <span class="stat-mini-label">Rating</span>
+                        </div>
+                    </div>
+                    <div class="game-actions">
+                        <button class="action-btn" title="Quick Stats">
+                            <i class="fas fa-chart-bar"></i>
+                        </button>
+                        <button class="action-btn" title="Settings">
+                            <i class="fas fa-cog"></i>
+                        </button>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+
+                <!-- Game Item 2 -->
+                <div class="game-item">
+                    <div class="game-thumbnail">
+                        <div class="game-placeholder">
+                            <i class="fas fa-dungeon"></i>
+                        </div>
+                        <div class="game-status online">
+                            <span></span>
+                            Online
+                        </div>
+                    </div>
+                    <div class="game-details">
+                        <h3>Fantasy Kingdom RPG</h3>
+                        <p class="game-description">Massive multiplayer fantasy roleplay experience</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-users"></i> 2,891 players</span>
+                            <span><i class="fas fa-server"></i> 12 servers</span>
+                            <span><i class="fas fa-clock"></i> Updated 5h ago</span>
+                        </div>
+                    </div>
+                    <div class="game-stats">
+                        <div class="stat-mini">
+                            <span class="stat-mini-value">99%</span>
+                            <span class="stat-mini-label">Uptime</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-mini-value">4.9</span>
+                            <span class="stat-mini-label">Rating</span>
+                        </div>
+                    </div>
+                    <div class="game-actions">
+                        <button class="action-btn" title="Quick Stats">
+                            <i class="fas fa-chart-bar"></i>
+                        </button>
+                        <button class="action-btn" title="Settings">
+                            <i class="fas fa-cog"></i>
+                        </button>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+
+                <!-- Game Item 3 -->
+                <div class="game-item">
+                    <div class="game-thumbnail">
+                        <div class="game-placeholder">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="game-status maintenance">
+                            <span></span>
+                            Maintenance
+                        </div>
+                    </div>
+                    <div class="game-details">
+                        <h3>Speed Racing Simulator</h3>
+                        <p class="game-description">Realistic racing simulation with custom vehicles</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-users"></i> 456 players</span>
+                            <span><i class="fas fa-server"></i> 3 servers</span>
+                            <span><i class="fas fa-clock"></i> Updated 1d ago</span>
+                        </div>
+                    </div>
+                    <div class="game-stats">
+                        <div class="stat-mini">
+                            <span class="stat-mini-value">95%</span>
+                            <span class="stat-mini-label">Uptime</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-mini-value">4.6</span>
+                            <span class="stat-mini-label">Rating</span>
+                        </div>
+                    </div>
+                    <div class="game-actions">
+                        <button class="action-btn" title="Quick Stats">
+                            <i class="fas fa-chart-bar"></i>
+                        </button>
+                        <button class="action-btn" title="Settings">
+                            <i class="fas fa-cog"></i>
+                        </button>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+
+                <!-- Game Item 4 -->
+                <div class="game-item">
+                    <div class="game-thumbnail">
+                        <div class="game-placeholder">
+                            <i class="fas fa-ghost"></i>
+                        </div>
+                        <div class="game-status development">
+                            <span></span>
+                            Development
+                        </div>
+                    </div>
+                    <div class="game-details">
+                        <h3>Zombie Survival Horror</h3>
+                        <p class="game-description">Cooperative survival horror experience (In Development)</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-users"></i> 23 players</span>
+                            <span><i class="fas fa-server"></i> 1 server</span>
+                            <span><i class="fas fa-clock"></i> Updated 3h ago</span>
+                        </div>
+                    </div>
+                    <div class="game-stats">
+                        <div class="stat-mini">
+                            <span class="stat-mini-value">N/A</span>
+                            <span class="stat-mini-label">Uptime</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-mini-value">-</span>
+                            <span class="stat-mini-label">Rating</span>
+                        </div>
+                    </div>
+                    <div class="game-actions">
+                        <button class="action-btn" title="Quick Stats">
+                            <i class="fas fa-chart-bar"></i>
+                        </button>
+                        <button class="action-btn" title="Settings">
+                            <i class="fas fa-cog"></i>
+                        </button>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

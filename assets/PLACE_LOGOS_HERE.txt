@@ -1,0 +1,19 @@
+Please add your logo files here:
+
+1. 0 - midasLogo.png  (Trident logo - recommended size: 400x400px)
+2. Midas.png          (Text logo - recommended size: 600x200px)
+
+These logos will be displayed throughout the website:
+- Navigation bar
+- Login page
+- Dashboard
+- Management panel
+- Footer
+
+For best results:
+- Use transparent PNG format
+- Ensure high resolution for crisp display
+- The trident logo should be square
+- The text logo can be rectangular
+
+Once you add the logos, you can delete this file.

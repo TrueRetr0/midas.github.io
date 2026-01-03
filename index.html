@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midas - Remote Admin Utility for Roblox</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Liquid Gold Canvas Background -->
+    <canvas id="liquidGold"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/0 - midasLogo.png" alt="Midas Logo" class="logo-icon">
+                <img src="assets/Midas.png" alt="Midas" class="logo-text">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="login.html" class="nav-link nav-login">Login</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="typewriter" data-text="The Golden Standard">The Golden Standard</h1>
+                <h2 class="subtitle fade-in-up">in Remote Game Administration</h2>
+                <p class="hero-description fade-in-up delay-1">
+                    Midas transforms how game creators manage their Roblox experiences.
+                    Control everything from anywhere with the power of gold at your fingertips.
+                </p>
+                <div class="hero-buttons fade-in-up delay-2">
+                    <a href="login.html" class="btn btn-primary">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#features" class="btn btn-secondary">
+                        <span>Learn More</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <i class="fas fa-server"></i>
+                    <span>Real-time Control</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Analytics</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-users"></i>
+                    <span>Player Management</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Features Showcase Section -->
+    <section class="features-showcase" id="features">
+        <div class="section-header">
+            <span class="section-label">FEATURES</span>
+            <h2 class="section-title">Everything You Need</h2>
+            <p class="section-subtitle">Powerful tools designed for professional game administrators</p>
+        </div>
+
+        <!-- Feature 1 -->
+        <div class="feature-block" data-scroll>
+            <div class="feature-content left">
+                <div class="feature-text">
+                    <span class="feature-number">01</span>
+                    <h3>Real-Time Server Management</h3>
+                    <p>Monitor and control your game servers from anywhere in the world. Track player counts, server health, and performance metrics in real-time with our advanced dashboard.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Live server statistics</li>
+                        <li><i class="fas fa-check"></i> Instant server commands</li>
+                        <li><i class="fas fa-check"></i> Performance monitoring</li>
+                        <li><i class="fas fa-check"></i> Automated alerts</li>
+                    </ul>
+                </div>
+                <div class="feature-visual">
+                    <div class="visual-container">
+                        <div class="metric-card">
+                            <i class="fas fa-users"></i>
+                            <span class="metric-value">1,234</span>
+                            <span class="metric-label">Active Players</span>
+                        </div>
+                        <div class="metric-card">
+                            <i class="fas fa-server"></i>
+                            <span class="metric-value">12</span>
+                            <span class="metric-label">Running Servers</span>
+                        </div>
+                        <div class="metric-card">
+                            <i class="fas fa-heartbeat"></i>
+                            <span class="metric-value">Healthy</span>
+                            <span class="metric-label">System Status</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-block reverse" data-scroll>
+            <div class="feature-content right">
+                <div class="feature-text">
+                    <span class="feature-number">02</span>
+                    <h3>Advanced Player Moderation</h3>
+                    <p>Take complete control over your player base with sophisticated moderation tools. Ban, kick, or warn players instantly, and maintain comprehensive audit logs.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Instant moderation actions</li>
+                        <li><i class="fas fa-check"></i> Player history tracking</li>
+                        <li><i class="fas fa-check"></i> Role-based permissions</li>
+                        <li><i class="fas fa-check"></i> Detailed audit logs</li>
+                    </ul>
+                </div>
+                <div class="feature-visual">
+                    <div class="visual-container">
+                        <div class="action-card">
+                            <i class="fas fa-ban"></i>
+                            <span>Ban Player</span>
+                        </div>
+                        <div class="action-card">
+                            <i class="fas fa-gavel"></i>
+                            <span>Moderate</span>
+                        </div>
+                        <div class="action-card">
+                            <i class="fas fa-history"></i>
+                            <span>View History</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-block" data-scroll>
+            <div class="feature-content left">
+                <div class="feature-text">
+                    <span class="feature-number">03</span>
+                    <h3>Remote Code Execution</h3>
+                    <p>Execute server-side code remotely for testing, debugging, and live updates. Our secure execution environment ensures your game stays safe while giving you maximum flexibility.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Secure code execution</li>
+                        <li><i class="fas fa-check"></i> Live debugging tools</li>
+                        <li><i class="fas fa-check"></i> Code history & templates</li>
+                        <li><i class="fas fa-check"></i> Multi-server deployment</li>
+                    </ul>
+                </div>
+                <div class="feature-visual">
+                    <div class="visual-container code-preview">
+                        <div class="code-header">
+                            <span>Remote Execution</span>
+                            <i class="fas fa-terminal"></i>
+                        </div>
+                        <div class="code-content">
+                            <code>
+                                <span class="code-keyword">game</span>.<span class="code-method">Players</span>:<span class="code-method">GetPlayers</span>()<br>
+                                <span class="code-comment">-- Execute commands</span><br>
+                                <span class="code-keyword">print</span>(<span class="code-string">"Midas Active"</span>)
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-block reverse" data-scroll>
+            <div class="feature-content right">
+                <div class="feature-text">
+                    <span class="feature-number">04</span>
+                    <h3>Comprehensive Analytics</h3>
+                    <p>Make data-driven decisions with our powerful analytics suite. Track player engagement, server performance, and revenue metrics all in one place.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Player engagement metrics</li>
+                        <li><i class="fas fa-check"></i> Revenue tracking</li>
+                        <li><i class="fas fa-check"></i> Custom reports</li>
+                        <li><i class="fas fa-check"></i> Trend analysis</li>
+                    </ul>
+                </div>
+                <div class="feature-visual">
+                    <div class="visual-container">
+                        <div class="chart-preview">
+                            <i class="fas fa-chart-bar"></i>
+                            <div class="chart-bars">
+                                <div class="bar" style="height: 60%"></div>
+                                <div class="bar" style="height: 80%"></div>
+                                <div class="bar" style="height: 45%"></div>
+                                <div class="bar" style="height: 90%"></div>
+                                <div class="bar" style="height: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about" data-scroll>
+        <div class="about-container">
+            <div class="about-content">
+                <span class="section-label">ABOUT MIDAS</span>
+                <h2>The Golden Touch for Your Games</h2>
+                <p class="about-text">
+                    Midas represents the pinnacle of remote game administration technology. Built by developers,
+                    for developers, our platform combines powerful functionality with an intuitive interface
+                    that makes managing your Roblox games effortless.
+                </p>
+                <p class="about-text">
+                    Whether you're running a small community server or managing a massive multiplayer experience,
+                    Midas provides the tools you need to maintain complete control. Our commitment to excellence
+                    means you can focus on creating amazing experiences while we handle the infrastructure.
+                </p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="10000">0</span>
+                        <span class="stat-label">Active Users</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="500">0</span>
+                        <span class="stat-label">Games Managed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="99">0</span>
+                        <span class="stat-label">% Uptime</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="24">0</span>
+                        <span class="stat-label">Hour Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing" data-scroll>
+        <div class="section-header">
+            <span class="section-label">PRICING</span>
+            <h2 class="section-title">Choose Your Plan</h2>
+            <p class="section-subtitle">Flexible pricing for teams of all sizes</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>Starter</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">9</span>
+                        <span class="period">/mo</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Up to 2 games</li>
+                    <li><i class="fas fa-check"></i> Basic analytics</li>
+                    <li><i class="fas fa-check"></i> Server management</li>
+                    <li><i class="fas fa-check"></i> Email support</li>
+                    <li class="disabled"><i class="fas fa-times"></i> Remote code execution</li>
+                    <li class="disabled"><i class="fas fa-times"></i> Advanced analytics</li>
+                </ul>
+                <a href="login.html" class="pricing-btn">Get Started</a>
+            </div>
+            <div class="pricing-card featured">
+                <div class="featured-badge">Most Popular</div>
+                <div class="pricing-header">
+                    <h3>Professional</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">29</span>
+                        <span class="period">/mo</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Up to 10 games</li>
+                    <li><i class="fas fa-check"></i> Advanced analytics</li>
+                    <li><i class="fas fa-check"></i> Server management</li>
+                    <li><i class="fas fa-check"></i> Priority support</li>
+                    <li><i class="fas fa-check"></i> Remote code execution</li>
+                    <li><i class="fas fa-check"></i> Custom roles</li>
+                </ul>
+                <a href="login.html" class="pricing-btn">Get Started</a>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>Enterprise</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">99</span>
+                        <span class="period">/mo</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Unlimited games</li>
+                    <li><i class="fas fa-check"></i> Advanced analytics</li>
+                    <li><i class="fas fa-check"></i> Server management</li>
+                    <li><i class="fas fa-check"></i> 24/7 dedicated support</li>
+                    <li><i class="fas fa-check"></i> Remote code execution</li>
+                    <li><i class="fas fa-check"></i> White-label options</li>
+                </ul>
+                <a href="login.html" class="pricing-btn">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" data-scroll>
+        <div class="cta-content">
+            <h2>Ready to Transform Your Game Management?</h2>
+            <p>Join thousands of developers who trust Midas for their remote administration needs</p>
+            <a href="login.html" class="btn btn-primary btn-large">
+                <span>Start Free Trial</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <img src="assets/0 - midasLogo.png" alt="Midas Logo" class="logo-icon">
+                    <img src="assets/Midas.png" alt="Midas" class="logo-text">
+                </div>
+                <p>The golden standard in remote game administration</p>
+            </div>
+            <div class="footer-column">
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#">Documentation</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Midas. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-discord"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/liquidGold.js"></script>
+</body>
+</html>
